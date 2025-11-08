@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <link rel="stylesheet" href="./style.css">
+ <title>Document</title>
+</head>
+<body>
+  <div class="scrollbox">
+   <table class="table">
+   <thead>
+    <tr>
+     <th>First Name</th>
+     <th>Last Name</th>
+     <th>Age</th>
+     <th>Status</th>
+     <th>Birthday</th>
+     <th>Actions</th>
+     <th>hobby</th>
+     <th>Country</th>
+     <th>City</th>
+     <th>Zip Code</th>
+     <th>Phone</th>
+     <th>Email</th>
+     <th>Occupation</th>
+     <th>Company</th>
+     <th>Department</th>
+     <th>Manager</th>
+     <th>Salary</th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <td>John</td>
+     <td>Doe</td>
+     <td>30</td>
+     <td>Active</td>
+     <td>1993-01-15</td>
+     <td>Edit | Delete</td>
+     <td>Reading</td>
+     <td>USA</td>
+     <td>New York</td>
+     <td>10001</td>
+     <td>+1-202-555-0143</td>
+     <td>johndoe@example.com</td>
+     <td>Software Engineer</td>
+     <td>ABC Corp</td>
+     <td>Engineering</td>
+     <td>Jane Smith</td>
+     <td>$100,000</td>
+    </tr>
+    <tr>
+     <td>Jane</td>
+     <td>Smith</td>
+     <td>28</td>
+     <td>Inactive</td>
+     <td>1995-03-22</td>
+     <td>Edit | Delete</td>
+     <td>Traveling</td>
+     <td>Canada</td>
+     <td>Toronto</td>
+     <td>M5H 2N2</td>
+     <td>+1-416-555-0198</td>
+     <td>janesmith@example.com</td>
+     <td>Designer</td>
+     <td>XYZ Ltd</td>
+     <td>Design</td>
+     <td>Tom Brown</td>
+     <td>$85,000</td>
+    </tr>
+    <tr>
+     <td>Michael</td>
+     <td>Johnson</td>
+     <td>35</td>
+     <td>Active</td>
+     <td>1988-07-10</td>
+     <td>Edit | Delete</td>
+     <td>Cooking</td>
+     <td>UK</td>
+     <td>London</td>
+     <td>EC1A 1BB</td>
+     <td>+44-20-7946-0958</td>
+     <td>mjohnson@example.com</td>
+     <td>Manager</td>
+     <td>DEF Inc</td>
+     <td>Operations</td>
+     <td>Sarah Lee</td>
+     <td>$120,000</td>
+    </tr>
+    <tr>
+     <td>Emily</td>
+     <td>Davis</td>
+     <td>26</td>
+     <td>Active</td>
+     <td>1997-11-05</td>
+     <td>Edit | Delete</td>
+     <td>Painting</td>
+     <td>Australia</td>
+     <td>Sydney</td>
+     <td>2000</td>
+     <td>+61-2-5550-1234</td>
+     <td>emilyd@example.com</td>
+     <td>Analyst</td>
+     <td>GHI Pty</td>
+     <td>Finance</td>
+     <td>Robert King</td>
+     <td>$75,000</td>
+    </tr>
+    <tr>
+     <td>David</td>
+     <td>Wilson</td>
+     <td>40</td>
+     <td>Inactive</td>
+     <td>1983-02-18</td>
+     <td>Edit | Delete</td>
+     <td>Golf</td>
+     <td>USA</td>
+     <td>Chicago</td>
+     <td>60601</td>
+     <td>+1-312-555-0177</td>
+     <td>davidw@example.com</td>
+     <td>Director</td>
+     <td>JKL Group</td>
+     <td>Marketing</td>
+     <td>Linda White</td>
+     <td>$150,000</td>
+    </tr>
+    <tr>
+     <td>Sarah</td>
+     <td>Lee</td>
+     <td>32</td>
+     <td>Active</td>
+     <td>1991-06-12</td>
+     <td>Edit | Delete</td>
+     <td>Yoga</td>
+     <td>New Zealand</td>
+     <td>Auckland</td>
+     <td>1010</td>
+     <td>+64-9-555-0123</td>
+     <td>sarahlee@example.com</td>
+     <td>HR Specialist</td>
+     <td>MNO Ltd</td>
+     <td>HR</td>
+     <td>David Wilson</td>
+     <td>$90,000</td>
+    </tr>
+    <tr>
+     <td>Chris</td>
+     <td>Martin</td>
+     <td>29</td>
+     <td>Active</td>
+     <td>1994-09-30</td>
+     <td>Edit | Delete</td>
+     <td>Music</td>
+     <td>USA</td>
+     <td>Los Angeles</td>
+     <td>90001</td>
+     <td>+1-213-555-0199</td>
+     <td>chrism@example.com</td>
+     <td>Developer</td>
+     <td>PQR Tech</td>
+     <td>IT</td>
+     <td>Emily Davis</td>
+     <td>$110,000</td>
+    </tr>
+    <tr>
+     <td>Jessica</td>
+     <td>Clark</td>
+     <td>27</td>
+     <td>Inactive</td>
+     <td>1996-04-17</td>
+     <td>Edit | Delete</td>
+     <td>Photography</td>
+     <td>UK</td>
+     <td>Manchester</td>
+     <td>M1 1AE</td>
+     <td>+44-161-555-0188</td>
+     <td>jessicac@example.com</td>
+     <td>Consultant</td>
+     <td>STU Solutions</td>
+     <td>Consulting</td>
+     <td>Michael Johnson</td>
+     <td>$95,000</td>
+    </tr>
+    <tr>
+     <td>Daniel</td>
+     <td>Moore</td>
+     <td>31</td>
+     <td>Active</td>
+     <td>1992-12-03</td>
+     <td>Edit | Delete</td>
+     <td>Running</td>
+     <td>Canada</td>
+     <td>Vancouver</td>
+     <td>V5K 0A1</td>
+     <td>+1-604-555-0133</td>
+     <td>danielm@example.com</td>
+     <td>Architect</td>
+     <td>VWX Design</td>
+     <td>Architecture</td>
+     <td>Jane Smith</td>
+     <td>$105,000</td>
+    </tr>
+    <tr>
+     <td>Laura</td>
+     <td>Walker</td>
+     <td>34</td>
+     <td>Active</td>
+     <td>1989-08-25</td>
+     <td>Edit | Delete</td>
+     <td>Swimming</td>
+     <td>Australia</td>
+     <td>Melbourne</td>
+     <td>3000</td>
+     <td>+61-3-5550-5678</td>
+     <td>lauraw@example.com</td>
+     <td>Scientist</td>
+     <td>YZA Labs</td>
+     <td>Research</td>
+     <td>Chris Martin</td>
+     <td>$130,000</td>
+    </tr>
+    <tr>
+     <td>Matthew</td>
+     <td>Hall</td>
+     <td>38</td>
+     <td>Inactive</td>
+     <td>1985-05-14</td>
+     <td>Edit | Delete</td>
+     <td>Fishing</td>
+     <td>USA</td>
+     <td>Houston</td>
+     <td>77001</td>
+     <td>+1-713-555-0166</td>
+     <td>matthall@example.com</td>
+     <td>Accountant</td>
+     <td>BCD Finance</td>
+     <td>Accounting</td>
+     <td>Sarah Lee</td>
+     <td>$92,000</td>
+    </tr>
+    <tr>
+     <td>Olivia</td>
+     <td>Young</td>
+     <td>25</td>
+     <td>Active</td>
+     <td>1998-10-09</td>
+     <td>Edit | Delete</td>
+     <td>Dancing</td>
+     <td>UK</td>
+     <td>Birmingham</td>
+     <td>B1 1AA</td>
+     <td>+44-121-555-0177</td>
+     <td>oliviay@example.com</td>
+     <td>Teacher</td>
+     <td>EFG School</td>
+     <td>Education</td>
+     <td>David Wilson</td>
+     <td>$70,000</td>
+    </tr>
+    <tr>
+     <td>James</td>
+     <td>Allen</td>
+     <td>36</td>
+     <td>Active</td>
+     <td>1987-03-28</td>
+     <td>Edit | Delete</td>
+     <td>Hiking</td>
+     <td>Canada</td>
+     <td>Montreal</td>
+     <td>H2X 1Y4</td>
+     <td>+1-514-555-0122</td>
+     <td>jamesa@example.com</td>
+     <td>Engineer</td>
+     <td>HIJ Engineering</td>
+     <td>Engineering</td>
+     <td>Jessica Clark</td>
+     <td>$115,000</td>
+    </tr>
+    <tr>
+     <td>Sophia</td>
+     <td>King</td>
+     <td>33</td>
+     <td>Inactive</td>
+     <td>1990-12-19</td>
+     <td>Edit | Delete</td>
+     <td>Writing</td>
+     <td>Australia</td>
+     <td>Brisbane</td>
+     <td>4000</td>
+     <td>+61-7-5550-4321</td>
+     <td>sophiak@example.com</td>
+     <td>Writer</td>
+     <td>KLM Media</td>
+     <td>Editorial</td>
+     <td>Daniel Moore</td>
+     <td>$80,000</td>
+    </tr>
+    <tr>
+     <td>Benjamin</td>
+     <td>Scott</td>
+     <td>37</td>
+     <td>Active</td>
+     <td>1986-11-23</td>
+     <td>Edit | Delete</td>
+     <td>Gardening</td>
+     <td>USA</td>
+     <td>San Francisco</td>
+     <td>94101</td>
+     <td>+1-415-555-0188</td>
+     <td>benjamins@example.com</td>
+     <td>Product Manager</td>
+     <td>NOP Products</td>
+     <td>Product</td>
+     <td>Laura Walker</td>
+     <td>$140,000</td>
+    </tr>
+    <tr>
+     <td>Grace</td>
+     <td>Green</td>
+     <td>29</td>
+     <td>Active</td>
+     <td>1994-02-11</td>
+     <td>Edit | Delete</td>
+     <td>Running</td>
+     <td>UK</td>
+     <td>Leeds</td>
+     <td>LS1 1UR</td>
+     <td>+44-113-555-0199</td>
+     <td>graceg@example.com</td>
+     <td>Marketing</td>
+     <td>QRS Marketing</td>
+     <td>Marketing</td>
+     <td>Matthew Hall</td>
+     <td>$88,000</td>
+    </tr>
+    <tr>
+     <td>William</td>
+     <td>Turner</td>
+     <td>41</td>
+     <td>Inactive</td>
+     <td>1982-04-02</td>
+     <td>Edit | Delete</td>
+     <td>Chess</td>
+     <td>Canada</td>
+     <td>Calgary</td>
+     <td>T2P 1J9</td>
+     <td>+1-403-555-0177</td>
+     <td>williamt@example.com</td>
+     <td>Consultant</td>
+     <td>TUV Consulting</td>
+     <td>Consulting</td>
+     <td>Olivia Young</td>
+     <td>$125,000</td>
+    </tr>
+    <tr>
+     <td>Chloe</td>
+     <td>Evans</td>
+     <td>24</td>
+     <td>Active</td>
+     <td>1999-09-15</td>
+     <td>Edit | Delete</td>
+     <td>Blogging</td>
+     <td>Australia</td>
+     <td>Perth</td>
+     <td>6000</td>
+     <td>+61-8-5550-8765</td>
+     <td>chloee@example.com</td>
+     <td>Journalist</td>
+     <td>WXY News</td>
+     <td>Media</td>
+     <td>James Allen</td>
+     <td>$78,000</td>
+    </tr>
+    <tr>
+     <td>Alexander</td>
+     <td>Wright</td>
+     <td>39</td>
+     <td>Active</td>
+     <td>1984-08-07</td>
+     <td>Edit | Delete</td>
+     <td>Photography</td>
+     <td>USA</td>
+     <td>Boston</td>
+     <td>02101</td>
+     <td>+1-617-555-0144</td>
+     <td>alexwright@example.com</td>
+     <td>Lead Engineer</td>
+     <td>YZA Labs</td>
+     <td>Engineering</td>
+     <td>Sophia King</td>
+     <td>$135,000</td>
+    </tr>
+    <tr>
+     <td>Ella</td>
+     <td>Harris</td>
+     <td>27</td>
+     <td>Inactive</td>
+     <td>1996-01-29</td>
+     <td>Edit | Delete</td>
+     <td>Traveling</td>
+     <td>UK</td>
+     <td>Glasgow</td>
+     <td>G1 1AA</td>
+     <td>+44-141-555-0177</td>
+     <td>ellah@example.com</td>
+     <td>HR Manager</td>
+     <td>BCD Finance</td>
+     <td>HR</td>
+     <td>Benjamin Scott</td>
+     <td>$98,000</td>
+    </tr>
+    <tr>
+     <td>Jack</td>
+     <td>Robinson</td>
+     <td>30</td>
+     <td>Active</td>
+     <td>1993-05-12</td>
+     <td>Edit | Delete</td>
+     <td>Football</td>
+     <td>Canada</td>
+     <td>Ottawa</td>
+     <td>K1A 0B1</td>
+     <td>+1-613-555-0199</td>
+     <td>jackr@example.com</td>
+     <td>Developer</td>
+     <td>PQR Tech</td>
+     <td>IT</td>
+     <td>Grace Green</td>
+     <td>$112,000</td>
+    </tr>
+    <tr>
+     <td>Mia</td>
+     <td>Lewis</td>
+     <td>28</td>
+     <td>Active</td>
+     <td>1995-07-21</td>
+     <td>Edit | Delete</td>
+     <td>Cooking</td>
+     <td>Australia</td>
+     <td>Adelaide</td>
+     <td>5000</td>
+     <td>+61-8-5550-2345</td>
+     <td>mial@example.com</td>
+     <td>Scientist</td>
+     <td>DEF Inc</td>
+     <td>Research</td>
+     <td>William Turner</td>
+     <td>$120,000</td>
+    </tr>
+    <tr>
+     <td>Henry</td>
+     <td>Walker</td>
+     <td>34</td>
+     <td>Inactive</td>
+     <td>1989-03-18</td>
+     <td>Edit | Delete</td>
+     <td>Reading</td>
+     <td>USA</td>
+     <td>Seattle</td>
+     <td>98101</td>
+     <td>+1-206-555-0188</td>
+     <td>henryw@example.com</td>
+     <td>Manager</td>
+     <td>JKL Group</td>
+     <td>Operations</td>
+     <td>Chloe Evans</td>
+     <td>$125,000</td>
+    </tr>
+    <tr>
+     <td>Ava</td>
+     <td>Young</td>
+     <td>26</td>
+     <td>Active</td>
+     <td>1997-12-11</td>
+     <td>Edit | Delete</td>
+     <td>Yoga</td>
+     <td>UK</td>
+     <td>Liverpool</td>
+     <td>L1 1AA</td>
+     <td>+44-151-555-0177</td>
+     <td>avay@example.com</td>
+     <td>Analyst</td>
+     <td>GHI Pty</td>
+     <td>Finance</td>
+     <td>Alexander Wright</td>
+     <td>$77,000</td>
+    </tr>
+    <tr>
+     <td>Samuel</td>
+     <td>King</td>
+     <td>32</td>
+     <td>Active</td>
+     <td>1991-10-23</td>
+     <td>Edit | Delete</td>
+     <td>Music</td>
+     <td>Canada</td>
+     <td>Quebec</td>
+     <td>G1A 0A2</td>
+     <td>+1-418-555-0199</td>
+     <td>samuelk@example.com</td>
+     <td>Developer</td>
+     <td>HIJ Engineering</td>
+     <td>IT</td>
+     <td>Ella Harris</td>
+     <td>$108,000</td>
+    </tr>
+    <tr>
+     <td>Lily</td>
+     <td>Scott</td>
+     <td>29</td>
+     <td>Inactive</td>
+     <td>1994-06-14</td>
+     <td>Edit | Delete</td>
+     <td>Painting</td>
+     <td>Australia</td>
+     <td>Gold Coast</td>
+     <td>4217</td>
+     <td>+61-7-5550-3456</td>
+     <td>lilys@example.com</td>
+     <td>Designer</td>
+     <td>XYZ Ltd</td>
+     <td>Design</td>
+     <td>Jack Robinson</td>
+     <td>$82,000</td>
+    </tr>
+    <tr>
+     <td>Logan</td>
+     <td>Moore</td>
+     <td>36</td>
+     <td>Active</td>
+     <td>1987-09-27</td>
+     <td>Edit | Delete</td>
+     <td>Golf</td>
+     <td>USA</td>
+     <td>Dallas</td>
+     <td>75201</td>
+     <td>+1-214-555-0177</td>
+     <td>loganm@example.com</td>
+     <td>Director</td>
+     <td>MNO Ltd</td>
+     <td>Marketing</td>
+     <td>Mia Lewis</td>
+     <td>$145,000</td>
+    </tr>
+    <tr>
+     <td>Zoe</td>
+     <td>Clark</td>
+     <td>25</td>
+     <td>Active</td>
+     <td>1998-02-08</td>
+     <td>Edit | Delete</td>
+     <td>Swimming</td>
+     <td>UK</td>
+     <td>Sheffield</td>
+     <td>S1 1AA</td>
+     <td>+44-114-555-0177</td>
+     <td>zoec@example.com</td>
+     <td>Teacher</td>
+     <td>EFG School</td>
+     <td>Education</td>
+     <td>Henry Walker</td>
+     <td>$72,000</td>
+    </tr>
+    <tr>
+     <td>Lucas</td>
+     <td>White</td>
+     <td>38</td>
+     <td>Inactive</td>
+     <td>1985-11-30</td>
+     <td>Edit | Delete</td>
+     <td>Fishing</td>
+     <td>Canada</td>
+     <td>Edmonton</td>
+     <td>T5J 0N3</td>
+     <td>+1-780-555-0199</td>
+     <td>lucasw@example.com</td>
+     <td>Accountant</td>
+     <td>BCD Finance</td>
+     <td>Accounting</td>
+     <td>Ava Young</td>
+     <td>$94,000</td>
+    </tr>
+    <tr>
+     <td>Harper</td>
+     <td>Lewis</td>
+     <td>27</td>
+     <td>Active</td>
+     <td>1996-05-19</td>
+     <td>Edit | Delete</td>
+     <td>Dancing</td>
+     <td>Australia</td>
+     <td>Canberra</td>
+     <td>2600</td>
+     <td>+61-2-5550-6789</td>
+     <td>harperl@example.com</td>
+     <td>Scientist</td>
+     <td>GHI Pty</td>
+     <td>Research</td>
+     <td>Samuel King</td>
+     <td>$118,000</td>
+    </tr>
+    <tr>
+     <td>Jacob</td>
+     <td>Martin</td>
+     <td>31</td>
+     <td>Active</td>
+     <td>1992-08-03</td>
+     <td>Edit | Delete</td>
+     <td>Hiking</td>
+     <td>USA</td>
+     <td>Miami</td>
+     <td>33101</td>
+     <td>+1-305-555-0199</td>
+     <td>jacobm@example.com</td>
+     <td>Engineer</td>
+     <td>HIJ Engineering</td>
+     <td>Engineering</td>
+     <td>Lily Scott</td>
+     <td>$117,000</td>
+    </tr>
+    <tr>
+     <td>Amelia</td>
+     <td>Wright</td>
+     <td>33</td>
+     <td>Inactive</td>
+     <td>1990-04-22</td>
+     <td>Edit | Delete</td>
+     <td>Writing</td>
+     <td>UK</td>
+     <td>Edinburgh</td>
+     <td>EH1 1AA</td>
+     <td>+44-131-555-0177</td>
+     <td>ameliaw@example.com</td>
+     <td>Writer</td>
+     <td>KLM Media</td>
+     <td>Editorial</td>
+     <td>Logan Moore</td>
+     <td>$83,000</td>
+    </tr>
+    <tr>
+     <td>Elijah</td>
+     <td>Green</td>
+     <td>37</td>
+     <td>Active</td>
+     <td>1986-06-16</td>
+     <td>Edit | Delete</td>
+     <td>Gardening</td>
+     <td>Canada</td>
+     <td>Winnipeg</td>
+     <td>R3C 4T3</td>
+     <td>+1-204-555-0199</td>
+     <td>elijahg@example.com</td>
+     <td>Product Manager</td>
+     <td>NOP Products</td>
+     <td>Product</td>
+     <td>Zoe Clark</td>
+     <td>$142,000</td>
+    </tr>
+
+   </tbody>
+  </table>
+  </div>
+</body>
+</html>
